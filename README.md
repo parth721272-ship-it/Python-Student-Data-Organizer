@@ -1,67 +1,46 @@
-# Project03-collection-menipulator
-# 🎓 Student Data Organizer (Python)
+# Student Data Organizer | Python
 
-## 📌 Description
+## Overview
 
-This is a simple **Student Data Organizer** program written in Python.
-It allows users to add, display, update, and delete student records easily using a menu-driven interface.
+A menu-driven Python console application for maintaining student records during a program session. Users can add, display, update, and delete student information, and view the subjects offered.
 
----
+## Features
 
-## 🚀 Features
+- Add student records with ID, name, age, grade, date of birth, and subjects.
+- Display stored student records.
+- Update student information.
+- Delete a student record.
+- Display the subjects offered.
+- Store records in Python data structures while the program is running.
 
-* ➕ Add new student
-* 📋 Display all students
-* ✏️ Update student information
-* ❌ Delete student record
-* 📚 Display all subjects offered
-* 🔁 Easy-to-use menu system
+## Python Concepts
 
----
+- Lists and dictionaries for storing records
+- Tuples for combining student ID and date of birth
+- Sets for storing unique subjects
+- Loops and conditional statements
+- User input and type conversion
 
-## 🧾 Data Structures Used
+## Project Files
 
-* **List (****`students`****)** → Stores all student records
-* **Dictionary (****`student_data`****)** → Stores details of each student
-* **Tuple (****`id_dob`****)** → Combines Student ID and Date of Birth
-* **Set (****`subjects`****)** → Stores unique subjects (no duplicates)
+```text
+Project03-collection-menipulator/
+├── proj3.py
+└── README.md
+```
 
----
+## Requirements
 
-## ▶️ How to Run
+Python 3. No third-party packages are required.
 
-1. Make sure Python is installed
-2. Save the file as `student_data_organizer.py`
-3. Run the program:
+## Run
 
 ```bash
-python student_data_organizer.py
+python proj3.py
 ```
 
----
+Use the numbered menu to select an operation. Records are stored in memory; they are not persisted to a database or file after the program exits.
 
-## 🧪 Example Menu
+## Author
 
-```id="menu123"
-Welcome to the Student Data Organizer!
-1. Add Student
-2. Display All Students
-3. Update Student Information
-4. Delete Student
-5. Display Subjects Offered
-6. Exit
-```
-
----
-
-## 📊 Example Output
-
-```id="out456"
-Student ID: 101 | Name: Rahul | Age: 18 | Grade: 12 | Subjects: Math, Science
-```
-
----
-
-## 👨‍💻 Author
-
-Name : Parth Patel 
+Parth Patel
