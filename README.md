@@ -14,7 +14,7 @@ Lists, dictionaries, tuples, sets, loops, conditional statements, user input, an
 
 ## Project Structure
 ```text
-Project03-collection-menipulator/
+Python-Student-Data-Organizer/
 ├── proj3.py
 └── README.md
 ```
